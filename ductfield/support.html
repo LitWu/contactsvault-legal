@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DuctField Support</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23132038%27/%3E%3Crect x=%2712%27 y=%2718%27 width=%2740%27 height=%2728%27 fill=%27none%27 stroke=%27%23f26522%27 stroke-width=%274%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%279%27 fill=%27none%27 stroke=%27%23e8f1ff%27 stroke-width=%273%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">DuctField · Support</div>
+    <h1>Support &amp; Engineering Notes</h1>
+    <p>Help for DuctField on iPhone (iOS 17+). English · Español · 简体中文 · 日本語</p>
+  </header>
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+  </nav>
+
+  <div class="card">
+    <h2>English — FAQ &amp; Troubleshooting</h2>
+    <h3>1. Why is rectangular equivalent diameter not equal-area diameter?</h3>
+    <p>DuctField uses Huebscher's equal-friction relationship (ASHRAE Ch. 21 Eq. 25: <span class="mono">De = 1.30 × (a·b)^0.625 / (a+b)^0.25</span>). A rectangle has more wetted perimeter than a circle, so its corners add friction. Two sizes with the same <span class="mono">De</span> carry the same airflow at the same friction rate per 100 ft — not the same cross-sectional area. Air velocity in the candidate table is computed from actual cross-section area, while fitting losses and band checks use that actual velocity.</p>
+    <h3>2. Where do friction and fitting numbers come from?</h3>
+    <p>Round friction solves Darcy–Colebrook iteratively using ASHRAE Fundamentals Ch. 21 roughness (ε = 0.0003 ft galvanized steel, 0.003 ft fully stretched flex duct, 0.00015 ft PVC). Fitting coefficients come from the ASHRAE Duct Fitting Database (3-1, 3-6, 3-8, 4-1, 5-10, 1-1). For a 90° branch takeoff, C is referenced to branch velocity pressure, so loss scales with (Vb/Vm)².</p>
+    <h3>3. What is free vs Pro?</h3>
+    <ul>
+      <li><strong>Free:</strong> Unlimited round sizing &amp; check, 4 residential velocity bands, first 5 rectangular and first 5 flat-oval matches, sea-level static runs with up to 2 fittings, and 1 saved job with up to 4 runs.</li>
+      <li><strong>Pro ($6.99 one-time):</strong> Full rectangular &amp; flat-oval lists (fixed height fit, 6:1 aspect option), commercial &amp; quiet velocity bands, flex &amp; PVC roughness, unlimited fittings + elevation/temperature correction, unlimited jobs &amp; runs, and PDF cut-sheet export to Files.</li>
+    </ul>
+    <h3>4. How do I restore Pro after reinstalling?</h3>
+    <p>Open Settings or tap any locked Pro feature to open the Pro sheet, then tap <strong>Restore Purchases</strong> while signed in to the Apple ID used for the original purchase. No subscription is involved — it is a one-time unlock.</p>
+    <h3>5. Where is my exported PDF?</h3>
+    <p>Tapping <strong>Export PDF Schedule</strong> opens Apple's Save to Files dialog. Choose On My iPhone (or iCloud Drive if you use it) and tap Save. You can open and share the PDF directly from the Files app.</p>
+    <h3>6. Disclaimer</h3>
+    <p>DuctField is an independent calculation aid and is not affiliated with ASHRAE, ACCA or SMACNA. Always verify final dimensions, fittings, blower curves and local building codes before fabrication.</p>
+  </div>
+
+  <div class="card">
+    <h2>简体中文 · 常见问题</h2>
+    <ul>
+      <li><strong>为什么矩形管当量直径不等于等面积圆直径？</strong>采用 Huebscher 等摩阻公式（非等面积）：矩形湿周更长、摩擦更大，所以矩形 18×12 的等效圆直径并不等于其等面积圆的直径。列表里的风速始终按实际截面积计算，管件损失按截面实际动压 Pv 计算。</li>
+      <li><strong>免费版与 Pro 的区别？</strong>免费版可无限做圆管选型与校核（4 种住宅风速带）、查看前 5 个矩形与扁椭圆匹配项、做最多 2 个管件的海平面静压试算，并保存 1 个工程（最多 4 个管段）。$6.99 买断 Pro 解锁全部矩形/扁椭圆规格（含固定高度筛选）、商业与静音风速带、软风管与 PVC 摩阻、无限管件与海拔/温度修正、无限工程与管段以及 PDF 导出。</li>
+      <li><strong>换机或重装后如何恢复 Pro？</strong>进入设置页或点击任意 Pro 锁定功能打开购买页，点击「恢复购买」，并确保使用原购买时的 Apple ID 登录。</li>
+      <li><strong>PDF 保存在哪里？</strong>点击「导出 PDF 排表」后，系统会弹出「存储到文件」窗口，选择「我的 iPhone」下的文件夹点击存储即可。</li>
+      <li><strong>数据安全吗？</strong>完全离线本地运行，不需要账号，不上传任何工程数据。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Español · Soporte rápido</h2>
+    <ul>
+      <li><strong>Diámetro equivalente:</strong> Usamos Huebscher para igual fricción (no igual área). La velocidad mostrada usa el área real de la sección.</li>
+      <li><strong>Gratis vs Pro:</strong> Gratis incluye cálculo circular ilimitado y 1 proyecto (4 tramos, 2 accesorios). Pro (pago único) desbloquea listas completas rectangulares y óvalo plano, bandas comerciales, corrección de altitud y PDF a Archivos.</li>
+      <li><strong>Restaurar Pro:</strong> Abre la pantalla Pro y toca «Restaurar compras» con el mismo Apple ID de la compra. No hay suscripción.</li>
+      <li><strong>PDF:</strong> Se guarda en la carpeta que elijas dentro de la app Archivos de Apple.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>日本語 · よくある質問</h2>
+    <ul>
+      <li><strong>相当直径について：</strong>面積等価ではなく摩擦等価（Huebscher 式）で計算しています。流速は実際の断面積から算出します。</li>
+      <li><strong>無料版と Pro：</strong>無料版は円形ダクト計算・住宅流速帯・上位候補5件・継手2個までの静圧計算・1ジョブ（4系統）保存が使えます。Pro（買い切り）は全サイズ表・商業流速帯・標高補正・PDF書き出し・無制限保存が使えます。</li>
+      <li><strong>復元方法：</strong>Pro 購入画面で「購入を復元」をタップしてください。購入時と同じ Apple ID が必要です。</li>
+      <li><strong>PDF の保存先：</strong>「ファイル」App の保存ダイアログで選んだフォルダに保存されます。</li>
+    </ul>
+  </div>
+
+  <div class="footer">Contact: use the developer contact option on the DuctField App Store product page.<br>© 2026 DuctField</div>
+</div>
+</body>
+</html>
