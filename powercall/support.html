@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PowerCall – Support &amp; User Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>PowerCall Support</h1>
+    <p>Batch CSV / Excel call queue, quiet-hours guard &amp; one-time purchase dialer</p>
+    <nav class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="#es">Español</a></nav>
+  </header>
+
+  <div class="card">
+    <h2>Quick Start (60 seconds)</h2>
+    <ol>
+      <li>On <strong>Lists</strong> (or Home), tap <strong>Import File</strong> and choose a <code>.csv</code>, Excel <code>.xlsx</code> or vCard <code>.vcf</code> file from the iOS Files app.</li>
+      <li>PowerCall auto-detects columns. Check the <strong>Phone</strong> column mapping, review the 8-row preview, and tap <strong>Next</strong>. For Excel files with banner rows above headers, use the <em>Header row</em> stepper to pick the header row.</li>
+      <li>Review the <strong>Import Summary</strong>: PowerCall shows exactly how many invalid phones, cross-list duplicates, Do-Not-Call numbers and recent <em>Not Interested</em> numbers were automatically filtered out.</li>
+      <li>Tap <strong>Import</strong> and then <strong>Start Calling</strong>. You can also tap <em>Edit Script &amp; Defaults</em> on any list to write your own pitch using <code>{firstName}</code>, <code>{company}</code> and custom column names like <code>{Role}</code>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Why does iOS ask me to confirm every call? Does PowerCall auto-dial silently?</h3>
+    <p>Apple's iOS rules do not allow third-party apps to place background phone calls silently without user confirmation. PowerCall opens the native Phone app via a standard <code>tel:</code> link, so you tap <em>Call</em> once on the system prompt. After the call ends, PowerCall uses Apple's public CallKit call-state observer to measure call duration and (when you are in the Phone app) sends a local notification with one-tap <strong>No Answer</strong> or <strong>Voicemail</strong> buttons so you can log the outcome without even switching back to PowerCall.</p>
+  </div>
+
+  <div class="card">
+    <h3>How does the Compliance Guard work?</h3>
+    <p>When enabled, PowerCall checks each lead's local time (using lead <em>State</em> column, time zone override, or offline area-code mapping) and time-of-day windows — federal 8 AM–9 PM baseline plus built-in stricter state windows (such as Florida/Oklahoma/Maryland/Washington/Massachusetts 8 AM–8 PM, Texas Sunday noon start, Kentucky 10 AM start, etc.), Sunday closures and US federal holiday closures for applicable states. It also checks rolling 24-hour attempt caps (3 calls per 24 hours in FL/OK/MD plus your own configurable daily cap).</p>
+    <p><strong>Important disclaimer:</strong> This guard is an assistive reminder tool, not legal advice. State telemarketing laws change and have exemptions; area codes do not always reflect a mobile user's current physical state (which is why importing a State column helps). PowerCall works offline and <strong>does not scrub numbers against the US National Do Not Call Registry</strong>. Always confirm compliance requirements for your business and jurisdictions. Rules were last checked on December 25, 2026.</p>
+  </div>
+
+  <div class="card">
+    <h3>What do the Import Summary numbers mean? Why were rows skipped?</h3>
+    <ul>
+      <li><strong>Invalid / missing phone:</strong> Cell has fewer than 7 digits or is blank (for example an email-only contact row).</li>
+      <li><strong>Do-Not-Call / recent Not Interested:</strong> These safety blocks take priority and are listed separately so you can see them clearly. Change the <em>Not Interested</em> suppression window (Off / 30 / 60 / 90 / 180 / 365 days) or turn off DNC skipping on Step 3 if you genuinely want to re-include them.</li>
+      <li><strong>Already in list(s):</strong> Numbers matching leads already in the target list (or any list when cross-list deduplication is on). Phone matching normalizes US/Canada numbers to <code>+1</code> so <code>(646) 555-0119</code> and <code>1-646-555-0119</code> are recognized as the same number.</li>
+      <li><strong>Duplicates in this file:</strong> Same number appearing more than once in your spreadsheet.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Can I customize outcome buttons and metrics?</h3>
+    <p>Yes. Go to <strong>Settings → Custom Outcome Buttons</strong> to rename, hide or add your own buttons (for example <em>Appointment Set</em> or <em>Quoted</em>). Each outcome maps to a behavior type (retry later, callback, interested, stop sequence, or add to Do-Not-Call) and can be flagged as "connected" (a human answered) for Contact Rate. Metrics are calculated transparently: <em>Contact Rate = Connected ÷ Attempts</em>, <em>Interest Rate = Interested ÷ Attempts</em>.</p>
+  </div>
+
+  <div class="card">
+    <h3>How do I export results back to my spreadsheet or switch iPhones?</h3>
+    <p>On any list, tap <strong>Export CSV</strong> to get a UTF-8 CSV (with BOM so Excel opens accents cleanly) containing all original extra columns plus Last Outcome, Last Called At, Attempts, Call Duration, Next Follow-Up and DNC flag. Cells starting with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> are safely escaped against spreadsheet formula injection.</p>
+    <p>To move all lists and settings to another iPhone: Settings → <strong>Export Full Backup (.json)</strong> → AirDrop or email the file to your new phone → in PowerCall on the new phone go to Settings → <strong>Restore Backup from File</strong>. Note that iOS may re-ask notification permission on the new device.</p>
+  </div>
+
+  <div class="card">
+    <h3>Undoing a mistake, call durations and Live Voicemail</h3>
+    <p>Tapped the wrong outcome? Tap <strong>Undo</strong> in the top bar of the session screen (or on the session completion screen). Undo restores your previous position, removes the logged outcome, restores any follow-up reminders that were cancelled, and removes a Do-Not-Call entry if that outcome added it.</p>
+    <p><strong>Call duration note:</strong> Call durations come from system telephony state callbacks. On iOS, if a callee has <em>Live Voicemail</em> enabled, the system may mark the call as "connected" even when a human never answered. PowerCall intentionally never assumes "connected" from a system signal alone — it shows the measured duration and lets you choose <em>Voicemail</em> or <em>No Answer</em> with one tap.</p>
+  </div>
+
+  <div class="card">
+    <h2 id="es">Soporte en Español</h2>
+    <p><strong>Importar:</strong> Ve a Listas → Importar Archivo y elige un CSV, Excel (.xlsx) o vCard (.vcf) desde la app Archivos del iPhone. PowerCall detecta columnas automáticamente, muestra vista previa y filtra duplicados, números DNC y contactos marcados "No Interesado" recientemente.</p>
+    <p><strong>Llamadas:</strong> iOS obliga a confirmar cada llamada en el aviso de la app Teléfono. Al colgar, recibirás una notificación local con botones rápidos (No Contesta / Buzón de Voz) para guardar el resultado sin volver a abrir la app manualmente, o puedes tocar la notificación para entrar directamente.</p>
+    <p><strong>Idioma:</strong> En Ajustes → Idioma de la App puedes elegir English o Español (o seguir el idioma del iPhone).</p>
+  </div>
+
+  <footer>Need help? Email <a href="mailto:littleuuuuu5@gmail.com">littleuuuuu5@gmail.com</a> — we typically reply within 2 business days.</footer>
+</div>
+</body>
+</html>
