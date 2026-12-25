@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PowerCall – Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>PowerCall Privacy Policy</h1>
+    <p>Effective date: December 25, 2026 · One-time purchase · 100% on-device</p>
+    <nav class="links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="#es">Español</a></nav>
+  </header>
+
+  <div class="card">
+    <div class="note"><strong>Summary:</strong> PowerCall collects <strong>no data</strong>. Your lead lists, scripts, notes, call outcomes, Do-Not-Call entries and settings never leave your iPhone except when <em>you</em> personally export and share a file. We operate no accounts, no backend servers, no analytics SDKs, no advertising SDKs and no tracking.</div>
+  </div>
+
+  <div class="card">
+    <h2>1. What data PowerCall stores (only on your iPhone)</h2>
+    <p>PowerCall saves the information you type or import into the app locally inside its sandboxed Application Support directory:</p>
+    <ul>
+      <li>Lead lists and lead details (name, company, phone number, email, state, optional time zone, notes, and extra spreadsheet columns).</li>
+      <li>Call scripts, objection cards, custom outcome buttons and app settings.</li>
+      <li>Call outcome history (timestamp, outcome label, optional call duration measured by iOS, notes) and follow-up reminder schedules.</li>
+      <li>Your personal Do-Not-Call suppression list.</li>
+    </ul>
+    <p>You can delete any list or lead inside the app, or delete PowerCall to remove all locally stored app data. You can also create a full JSON backup file at any time from Settings → Backup &amp; Data.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Permissions PowerCall uses — and permissions it never requests</h2>
+    <ul>
+      <li><strong>Contacts (Address Book):</strong> PowerCall <strong>never</strong> reads or modifies your iPhone Contacts. Leads are imported only from spreadsheet/vCard files you choose in the iOS Files picker (or open via system share/import into Files). Reading files via the system file picker grants access only to the specific file you select.</li>
+      <li><strong>Call Kit call-state observer (CXCallObserver):</strong> PowerCall uses Apple's public CallKit call-state observation API solely to detect when an outgoing cellular call starts, ends, and how many seconds it lasted. PowerCall does not obtain phone numbers of calls from CallKit, does not record audio, does not intercept or place VoIP calls, and never accesses call content.</li>
+      <li><strong>Notifications:</strong> PowerCall requests notification permission only to deliver (a) local follow-up callback reminders you scheduled and (b) an immediate on-device "Call ended" notification with quick outcome buttons (No Answer / Voicemail) after you hang up. All notification processing happens on your device.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. How calls are placed</h2>
+    <p>PowerCall places calls using the iPhone's native <em>Phone</em> app (via standard <code>tel:</code> links) using your own phone number and mobile carrier plan. PowerCall is not a VoIP service, does not route calls through developer servers, does not record calls and does not spoof caller ID. As required by Apple, iOS asks you to confirm each call in the system prompt. Standard voice/SMS charges from your carrier may apply.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Exporting, sharing and restoring backups</h2>
+    <p>When you tap <em>Export CSV</em>, <em>Export DNC</em>, or <em>Export Full Backup</em>, PowerCall creates a file locally and shows the standard iOS Share Sheet. If you send that file to email, cloud storage, messaging apps or AirDrop recipients, that transmission is performed by iOS and the destination service under their own privacy policies. PowerCall itself never uploads your files to a developer server (because we have none).</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Third-party SDKs, analytics and tracking</h2>
+    <p>None. PowerCall includes zero third-party analytics, crash-reporting, advertising or attribution SDKs. It does not use App Tracking Transparency because it never tracks you. It contains a privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declaring no collected data types and no tracking.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Children's privacy</h2>
+    <p>PowerCall is a business productivity tool intended for adult sales professionals and is not directed to children under 13.</p>
+  </div>
+
+  <div class="card">
+    <h2>7. Changes to this policy &amp; contact</h2>
+    <p>If a future version ever changes how data is handled, this page will be updated before such a release. Questions? Email <a href="mailto:littleuuuuu5@gmail.com">littleuuuuu5@gmail.com</a>.</p>
+  </div>
+
+  <div class="card" id="es" lang="es">
+    <h2>Política de Privacidad – Español</h2>
+    <div class="note"><strong>Resumen:</strong> PowerCall no recopila ningún dato. Tus listas, guiones, notas, historial de llamadas y lista No Llamar se guardan únicamente en tu iPhone y solo salen del dispositivo si tú decides exportar y compartir un archivo.</div>
+    <p><strong>Almacenamiento local:</strong> Los contactos, resultados de llamadas, recordatorios de seguimiento y ajustes se guardan en el directorio privado de la app en tu iPhone. Sin cuentas, sin servidores propios, sin analítica ni publicidad. Eliminar la app elimina sus datos locales.</p>
+    <p><strong>Permisos:</strong> PowerCall nunca accede a la app Contactos del iPhone; importa solo archivos CSV, Excel o vCard que elijas desde Archivos. Usa el observador público de estado de llamadas de CallKit únicamente para medir duración y detectar cuándo termina la llamada (no graba audio ni obtiene números desde CallKit). Usa notificaciones locales para recordatorios de devolución de llamada y botones rápidos de resultado tras colgar.</p>
+    <p><strong>Llamadas:</strong> Las llamadas se realizan con la app Teléfono del iPhone y tu propia línea de operador, confirmando cada llamada en el aviso del sistema. iOS no permite marcación silenciosa en segundo plano. PowerCall no graba llamadas ni enmascara tu número.</p>
+    <p><strong>Exportación:</strong> Los archivos CSV y de respaldo JSON solo se comparten cuando pulsas los botones de exportar/compartir mediante la hoja de compartir de iOS. Contacto: <a href="mailto:littleuuuuu5@gmail.com">littleuuuuu5@gmail.com</a>.</p>
+  </div>
+
+  <footer>PowerCall · One-time purchase · Made for iPhone (iOS 17+)</footer>
+</div>
+</body>
+</html>
