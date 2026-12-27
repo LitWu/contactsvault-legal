@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopMath – CNC Machinist Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>ShopMath</h1>
+    <p>Offline CNC &amp; machinist reference calculator — hole patterns, gear measurements, indexing, knurling, trig, taper, stock weight and tap drills.</p>
+    <nav class="links"><a href="privacy.html">Privacy Policy</a><a href="support.html">Support &amp; Safety Guide</a></nav>
+  </header>
+
+  <div class="card">
+    <h2>Built for the shop floor. Works 100% offline.</h2>
+    <p>ShopMath is a focused one-time-purchase utility for CNC operators, manual machinists and apprentices. No account, no ads, no analytics, no cloud sync — your presets and numbers stay on your iPhone.</p>
+    <ul>
+      <li><strong>Free tools:</strong> Bolt circle &amp; serpentine grid hole coordinates with 2D drawing and full CSV copy, stock weight calculator (11 materials), tap drill chart (Metric coarse/fine, UNC, UNF), and right-angle triangle solver.</li>
+      <li><strong>ShopMath Pro (one-time purchase, $14.99):</strong> Headless G81 drilling block generator with <code>.nc</code> export, involute spur gear over-pins &amp; best-pin finder &amp; span measurement table, dividing-head indexing with B&amp;S hole plates, knurl pitch/TPI/DP integer-tooth matching, oblique triangle &amp; lathe taper with tailstock setover, and unlimited presets with JSON backup.</li>
+    </ul>
+  </div>
+
+  <div class="card warn">
+    <h3>Important Shop Safety Notice</h3>
+    <p>G-code output in ShopMath is intentionally a <strong>headless coordinate drilling block</strong> (G21/G20, G90, G98/G99, G81 with explicit X/Y/Z/R/F, G80). It never outputs spindle commands, coolant, tool changes, work offsets (G54–G59), tool length compensation (G43/G44), homing or incremental mode. It targets Fanuc/Haas-style controls and is <strong>not compatible with Grbl</strong>.</p>
+    <p>Always verify coordinates, work origin, tool length offsets, spindle speed and retract planes on the machine control, and prove out every program with simulation, dry run or single-block on scrap before production cutting. ShopMath is an assistive reference tool, not a replacement for CAM verification or safe machining practices.</p>
+  </div>
+
+  <footer>Contact: <a href="mailto:littleuuuuu5@gmail.com">littleuuuuu5@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
+</div>
+</body>
+</html>
